@@ -5,7 +5,7 @@ class Kenning < Formula
   license :cannot_represent
 
   url "https://github.com/kenninglabs/homebrew-kenning/releases/download/v0.1.0/kenning-0.1.0-aarch64-apple-darwin.tar.gz"
-  sha256 "497ba1bb7dafef36ad8bb734208d1d05f2624eec1c8cbbc4f65d42ecec692c8f"
+  sha256 "3544d58d32a3d9b10eb47a81c77f8e61d2a24867656d4d6f4dd248ef7ac54f04"
 
   def install
     bin.install "kenning"
