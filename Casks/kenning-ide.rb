@@ -1,6 +1,6 @@
 cask "kenning-ide" do
   version "0.1.0"
-  sha256 "326f85549dbc457de05a73b8ed07b42360d618f5480453bc6b27230a571be97d"
+  sha256 "888674f5acd3d910db5d5a733430de480e1b5ef9afa4935aac85986764c3e788"
 
   url "https://github.com/kenninglabs/homebrew-kenning/releases/download/v0.1.0/Kenning-0.1.0.zip"
   name "Kenning"
